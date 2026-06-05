@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Rodoforte Corretora de Seguros — soluções completas em seguros para veículos, cargas, propriedades, vida e equipamentos agrícolas. Atendimento especializado em Nova Ponte e região. Solicite sua cotação.">
+  <meta name="theme-color" content="#0A2746">
+  <title>Rodoforte Corretora de Seguros | Proteção inteligente para o que importa</title>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Rodoforte Corretora de Seguros">
+  <meta property="og:description" content="Proteção inteligente para o que realmente importa. Seguros para veículos, cargas, vida, residência, empresa e agronegócio.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="icon" href="assets/icons/favicon.svg" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/icons/favicon.svg">
+</head>
+<body>
+  <!-- ============ LOADING SCREEN ============ -->
+  <div class="loader" id="loader" role="status" aria-label="Carregando">
+    <span class="loader__label">Rodoforte • Corretora de Seguros</span>
+    <div class="loader__center">
+      <span class="loader__word" id="loaderWord">Proteção</span>
+    </div>
+    <div class="loader__count" id="loaderCount" aria-hidden="true">000</div>
+    <div class="loader__bar"><span class="loader__bar-fill" id="loaderBar"></span></div>
+  </div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar" role="banner">
+    <div class="container navbar__inner">
+      <a href="#inicio" class="navbar__brand" aria-label="Rodoforte — Início">
+        <img src="assets/icons/logo.svg" alt="" class="navbar__mark" width="54" height="54" aria-hidden="true">
+        <span class="navbar__wordmark">Rodo<span class="navbar__wordmark-accent">forte</span></span>
+      </a>
+      <button class="navbar__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="navbar__nav" id="navMenu" role="navigation">
+        <div class="navbar__nav-header">
+          <a href="#inicio" class="navbar__nav-brand" aria-label="Rodoforte — Início">
+            <img src="assets/icons/logo.svg" alt="" class="navbar__mark" width="48" height="48" aria-hidden="true">
+            <span class="navbar__wordmark">Rodo<span class="navbar__wordmark-accent">forte</span></span>
+          </a>
+          <p class="navbar__slogan">Segurança, confiança e tranquilidade em cada trajeto.</p>
+        </div>
+        <ul class="navbar__list">
+          <li><a href="#inicio" class="navbar__link">Início</a></li>
+          <li><a href="#sobre" class="navbar__link">Sobre</a></li>
+          <li><a href="#seguros" class="navbar__link">Seguros</a></li>
+          <li><a href="#diferenciais" class="navbar__link">Diferenciais</a></li>
+          <li><a href="#cotacao" class="navbar__link">Simulação</a></li>
+          <li><a href="#parceiros" class="navbar__link">Parceiros</a></li>
+        </ul>
+        <a href="#cotacao" class="btn btn--cta navbar__cta">Solicitar Cotação</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio" aria-label="Banner principal">
+      <div class="hero__media" aria-hidden="true">
+        <video class="hero__video" id="heroVideo" muted loop playsinline preload="auto"
+               poster="assets/videos/highway-poster.jpg?v=3"
+               data-src-desktop="assets/videos/highway-desktop"
+               data-src-mobile="assets/videos/highway-mobile"></video>
+      </div>
+      <div class="hero__aurora" aria-hidden="true"></div>
+      <div class="hero__grid-lines" aria-hidden="true"></div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <div class="hero__text">
+          <span class="hero__badge hero-anim">
+            <span class="hero__badge-dot" aria-hidden="true"></span>
+            Corretora de Seguros • Nova Ponte – MG
+          </span>
+          <h1 class="hero__title hero-anim">
+            Proteção inteligente para o que <span class="hero__title-accent">realmente importa.</span>
+          </h1>
+          <p class="hero__rotator hero-anim">
+            Especialistas em proteger sua
+            <span class="hero__rotator-word" id="heroRotator" aria-live="polite">frota</span>
+          </p>
+          <p class="hero__subtitle hero-anim">
+            Soluções completas em seguros para veículos, frotas, cargas, propriedades, vida e equipamentos
+            agrícolas — com atendimento especializado e personalizado para cada cliente.
+          </p>
+          <div class="hero__actions hero-anim">
+            <a href="#cotacao" class="btn btn--cta btn--lg">
+              Solicitar Cotação
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="https://wa.me/553499534548" data-whatsapp-link class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener noreferrer">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884"/></svg>
+              Falar no WhatsApp
+            </a>
+          </div>
+          <div class="hero__stats reveal" data-delay="360">
+            <div class="hero__stat">
+              <strong data-count="13">0</strong>
+              <span>Seguradoras parceiras</span>
+            </div>
+            <div class="hero__stat">
+              <strong data-count="100" data-suffix="%">0%</strong>
+              <span>Atendimento personalizado</span>
+            </div>
+            <div class="hero__stat">
+              <strong>#1</strong>
+              <span>Veículos e frotas</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero__panel reveal" data-delay="240" aria-label="Coberturas em destaque">
+          <div class="hero__panel-glow" aria-hidden="true"></div>
+          <h2 class="hero__panel-title">Coberturas que protegem cada trajeto</h2>
+          <ul class="hero__panel-list">
+            <li class="hero__panel-item hero__panel-item--feat">
+              <span class="hero__panel-ic" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l1.8-4.2A2 2 0 0 1 7.6 7h8.8a2 2 0 0 1 1.8 1.3l1.8 4.2"/><path d="M2.8 12.5h18.4v4a1 1 0 0 1-1 1H18"/><path d="M6 17.5H4a1 1 0 0 1-1-1v-4"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>
+              </span>
+              <span class="hero__panel-txt">Veículos, frotas e caminhões</span>
+              <em class="hero__panel-tag">Nossa especialidade</em>
+            </li>
+            <li class="hero__panel-item">
+              <span class="hero__panel-ic" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.5h11.5v10H2z"/><path d="M13.5 9.5h4l3.5 3.5v3.5h-7.5z"/><circle cx="6.5" cy="18" r="1.7"/><circle cx="17.5" cy="18" r="1.7"/></svg>
+              </span>
+              <span class="hero__panel-txt">Transporte de cargas</span>
+            </li>
+            <li class="hero__panel-item">
+              <span class="hero__panel-ic" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11L12 4.5l8.5 6.5"/><path d="M5.5 9.8V19h13V9.8"/><path d="M10 19v-4.5h4V19"/></svg>
+              </span>
+              <span class="hero__panel-txt">Patrimônio e residência</span>
+            </li>
+            <li class="hero__panel-item">
+              <span class="hero__panel-ic" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m10 11 11 .9a1 1 0 0 1 .8 1.1l-.665 4.158a1 1 0 0 1-.988.842H20"/><path d="M16 18h-5"/><path d="M18 5a1 1 0 0 0-1 1v5.573"/><path d="M3 4h8.129a1 1 0 0 1 .99.863L13 11.246"/><path d="M4 11V4"/><path d="M8 10.1V4"/><circle cx="18" cy="18" r="2"/><circle cx="7" cy="15" r="5"/><path d="M7 15h.01"/></svg>
+              </span>
+              <span class="hero__panel-txt">Equipamentos agrícolas</span>
+            </li>
+          </ul>
+          <a href="#seguros" class="hero__panel-link">Ver todos os seguros
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </aside>
+      </div>
+      <a href="#sobre" class="hero__scroll" aria-label="Rolar para baixo">
+        <span class="hero__scroll-mouse" aria-hidden="true"><span></span></span>
+      </a>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="section sobre" id="sobre" aria-labelledby="sobre-title">
+      <div class="container">
+        <div class="sobre__grid">
+          <div class="sobre__content reveal">
+            <span class="section__label">Quem Somos</span>
+            <h2 id="sobre-title" class="section__title">Uma corretora que coloca a sua segurança em primeiro lugar</h2>
+            <p class="sobre__lead">
+              A Rodoforte Corretora de Seguros é especializada em corretagem de seguros, com forte atuação em
+              <strong>veículos, frotas e caminhões</strong>, seguro transporte de cargas e proteção patrimonial. Trabalhamos para oferecer segurança
+              e tranquilidade para pessoas, empresas, produtores rurais e transportadores, sempre com atendimento
+              próximo, transparente e eficiente.
+            </p>
+            <p class="sobre__text">
+              Com sede em <strong>Nova Ponte</strong>, atuamos com as principais seguradoras do país para encontrar
+              as melhores coberturas e condições para cada necessidade.
+            </p>
+            <div class="sobre__highlights">
+              <div class="sobre__highlight-item">
+                <span class="sobre__highlight-ic" aria-hidden="true">🤝</span>
+                <div><strong>Atendimento próximo</strong><p>Consultoria humana e sem complicação.</p></div>
+              </div>
+              <div class="sobre__highlight-item">
+                <span class="sobre__highlight-ic" aria-hidden="true">🛡️</span>
+                <div><strong>Proteção patrimonial</strong><p>Seu patrimônio e sua carga sempre seguros.</p></div>
+              </div>
+            </div>
+            <a href="#cotacao" class="btn btn--cta">Quero uma cotação</a>
+          </div>
+
+          <div class="sobre__visual reveal" data-delay="150">
+            <div class="sobre__card sobre__card--main">
+              <div class="sobre__card-brand" aria-hidden="true">
+                <img src="assets/icons/logo.svg" alt="" class="sobre__card-mark" width="56" height="56">
+                <span class="sobre__card-wordmark">Rodo<span class="sobre__card-wordmark-accent">forte</span></span>
+              </div>
+              <h3>Veículos, frotas e caminhões</h3>
+              <p>Nossa especialidade: proteção completa para carros, motos, caminhões e frotas comerciais, com cobertura sob medida para cada operação.</p>
+            </div>
+            <div class="sobre__card sobre__card--float">
+              <span class="sobre__card-num">+13</span>
+              <span class="sobre__card-label">seguradoras parceiras de confiança</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SEGUROS ============ -->
+    <section class="section seguros" id="seguros" aria-labelledby="seguros-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label">Seguros que oferecemos</span>
+          <h2 id="seguros-title" class="section__title">Coberturas completas para cada necessidade</h2>
+          <p class="section__desc">Soluções personalizadas com as melhores condições do mercado — da sua família ao seu negócio.</p>
+        </header>
+
+        <div class="seguros-carousel reveal" id="segurosCarousel" aria-roledescription="carrossel" data-delay="100">
+          <div class="seguros-carousel__header">
+            <button type="button" class="seguros-carousel__btn seguros-carousel__btn--prev" id="segurosPrev" aria-label="Seguro anterior" aria-controls="segurosTrack">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button type="button" class="seguros-carousel__btn seguros-carousel__btn--next" id="segurosNext" aria-label="Próximo seguro" aria-controls="segurosTrack">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="seguros-carousel__viewport" id="segurosViewport">
+            <div class="seguros-carousel__track" id="segurosTrack" aria-live="polite">
+
+              <article class="seguro-card seguro-card--featured" data-icon="fleet" data-slide="0">
+                <span class="seguro-card__accent" aria-hidden="true"></span>
+                <span class="seguro-card__shine" aria-hidden="true"></span>
+                <span class="seguro-card__tag">Especialidade</span>
+                <div class="seguro-card__icon-wrap"><div class="seguro-card__icon"><img src="assets/icons/fleet.svg" alt="Ícone Veículos, frotas e caminhões" width="56" height="56" loading="lazy"></div></div>
+                <span class="seguro-card__num">01</span>
+                <h3>Veículos, frotas e caminhões</h3>
+                <p>Especialidade da Rodoforte: proteção completa para carros, motos, caminhões e frotas comerciais, com cobertura sob medida para cada operação.</p>
+                <ul class="seguro-card__benefits">
+                  <li>Carros, motos e caminhões</li>
+                  <li>Frotas comerciais</li>
+                  <li>Assistência 24h</li>
+                </ul>
+                <a href="#cotacao" class="btn btn--cta btn--sm">Solicitar Cotação</a>
+              </article>
+
+              <article class="seguro-card" data-icon="heart" data-slide="1">
+                <span class="seguro-card__accent" aria-hidden="true"></span>
+                <span class="seguro-card__shine" aria-hidden="true"></span>
+                <div class="seguro-card__icon-wrap"><div class="seguro-card__icon"><img src="assets/icons/heart.svg" alt="Ícone Seguro de Vida" width="56" height="56" loading="lazy"></div></div>
+                <span class="seguro-card__num">02</span>
+                <h3>Seguro de Vida</h3>
+                <p>Proteção financeira para você e sua família em casos de imprevistos, com mais segurança para o futuro.</p>
+                <ul class="seguro-card__benefits">
+                  <li>Amparo à família</li>
+                  <li>Cobertura por invalidez</li>
+                  <li>Planos acessíveis</li>
+                </ul>
+                <a href="#cotacao" class="btn btn--cta btn--sm">Solicitar Cotação</a>
+              </article>
+
+              <article class="seguro-card" data-icon="home" data-slide="2">
+                <span class="seguro-card__accent" aria-hidden="true"></span>
+                <span class="seguro-card__shine" aria-hidden="true"></span>
+                <div class="seguro-card__icon-wrap"><div class="seguro-card__icon"><img src="assets/icons/home.svg" alt="Ícone Seguro Residencial" width="56" height="56" loading="lazy"></div></div>
+                <span class="seguro-card__num">03</span>
+                <h3>Seguro Residencial</h3>
+                <p>Proteja sua casa contra incêndios, furtos, danos elétricos, vendavais e outros imprevistos.</p>
+                <ul class="seguro-card__benefits">
+                  <li>Incêndio e vendaval</li>
+                  <li>Danos elétricos</li>
+                  <li>Assistência domiciliar</li>
+                </ul>
+                <a href="#cotacao" class="btn btn--cta btn--sm">Solicitar Cotação</a>
+              </article>
+
+              <article class="seguro-card" data-icon="building" data-slide="3">
+                <span class="seguro-card__accent" aria-hidden="true"></span>
+                <span class="seguro-card__shine" aria-hidden="true"></span>
+                <div class="seguro-card__icon-wrap"><div class="seguro-card__icon"><img src="assets/icons/building.svg" alt="Ícone Seguro Empresarial" width="56" height="56" loading="lazy"></div></div>
+                <span class="seguro-card__num">04</span>
+                <h3>Seguro Empresarial</h3>
+                <p>Coberturas que mantêm seu negócio seguro contra incêndios, roubos, danos estruturais e responsabilidade civil.</p>
+                <ul class="seguro-card__benefits">
+                  <li>Patrimônio e operação</li>
+                  <li>Responsabilidade civil</li>
+                  <li>Continuidade do negócio</li>
+                </ul>
+                <a href="#cotacao" class="btn btn--cta btn--sm">Solicitar Cotação</a>
+              </article>
+
+              <article class="seguro-card" data-icon="fleet" data-slide="4">
+                <span class="seguro-card__accent" aria-hidden="true"></span>
+                <span class="seguro-card__shine" aria-hidden="true"></span>
+                <div class="seguro-card__icon-wrap"><div class="seguro-card__icon"><img src="assets/icons/fleet.svg" alt="Ícone Seguro Transporte de Carga" width="56" height="56" loading="lazy"></div></div>
+                <span class="seguro-card__num">05</span>
+                <h3>Seguro Transporte de Carga</h3>
+                <p>Segurança para mercadorias durante o transporte, reduzindo riscos em operações logísticas e rodoviárias.</p>
+                <ul class="seguro-card__benefits">
+                  <li>RCTR-C e RCF-DC</li>
+                  <li>Roubo e avarias</li>
+                  <li>Gestão de risco</li>
+                </ul>
+                <a href="#cotacao" class="btn btn--cta btn--sm">Solicitar Cotação</a>
+              </article>
+
+              <article class="seguro-card" data-icon="tractor" data-slide="5">
+                <span class="seguro-card__accent" aria-hidden="true"></span>
+                <span class="seguro-card__shine" aria-hidden="true"></span>
+                <div class="seguro-card__icon-wrap"><div class="seguro-card__icon"><img src="assets/icons/tractor.svg" alt="Ícone Equipamentos Agrícolas" width="56" height="56" loading="lazy"></div></div>
+                <span class="seguro-card__num">06</span>
+                <h3>Equipamentos Agrícolas</h3>
+                <p>Proteção para tratores, colheitadeiras e máquinas agrícolas contra acidentes, danos e imprevistos no campo.</p>
+                <ul class="seguro-card__benefits">
+                  <li>Tratores e colheitadeiras</li>
+                  <li>Quebra e acidentes</li>
+                  <li>Roubo e incêndio</li>
+                </ul>
+                <a href="#cotacao" class="btn btn--cta btn--sm">Solicitar Cotação</a>
+              </article>
+
+            </div>
+          </div>
+          <div class="seguros-carousel__dots" id="segurosDots" role="tablist" aria-label="Navegação dos seguros"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DIFERENCIAIS ============ -->
+    <section class="section diferenciais" id="diferenciais" aria-labelledby="dif-title">
+      <div class="diferenciais__bg" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section__header section__header--light reveal">
+          <span class="section__label">Diferenciais</span>
+          <h2 id="dif-title" class="section__title">Por que escolher a Rodoforte?</h2>
+          <p class="section__desc">Mais que apólices: uma parceria de confiança do começo ao fim.</p>
+        </header>
+
+        <div class="diferenciais-carousel reveal" id="diferenciaisCarousel" aria-roledescription="carrossel" data-delay="100">
+          <div class="diferenciais-carousel__viewport" id="diferenciaisViewport">
+            <div class="diferenciais-carousel__track" id="diferenciaisTrack" aria-live="polite">
+
+              <article class="dif-card" data-slide="0">
+                <span class="dif-card__ic" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3 4 14h7l-1 7 9-11h-7l1-7Z"/></svg>
+                </span>
+                <h3>Atendimento rápido e humanizado</h3>
+                <p>Pessoas reais cuidando de você, com agilidade e empatia em cada contato.</p>
+              </article>
+
+              <article class="dif-card" data-slide="1">
+                <span class="dif-card__ic" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.5h11.5v10H2z"/><path d="M13.5 9.5h4l3.5 3.5v3.5h-7.5z"/><circle cx="6.5" cy="18" r="1.6"/><circle cx="17.5" cy="18" r="1.6"/></svg>
+                </span>
+                <h3>Especialistas em seguro de carga</h3>
+                <p>Expertise profunda em transporte rodoviário e operações logísticas.</p>
+              </article>
+
+              <article class="dif-card" data-slide="2">
+                <span class="dif-card__ic" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4h-7M10 4H3M21 12h-9M8 12H3M21 20h-5M12 20H3"/><circle cx="12" cy="4" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="16" cy="20" r="2"/></svg>
+                </span>
+                <h3>Planos personalizados</h3>
+                <p>Coberturas desenhadas sob medida para o seu perfil e necessidade.</p>
+              </article>
+
+              <article class="dif-card" data-slide="3">
+                <span class="dif-card__ic" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v16"/><path d="M12 9h7a1 1 0 0 1 1 1v11"/><path d="M3 21h18"/><path d="M8 8h0M8 12h0M8 16h0M16 13h0M16 17h0"/></svg>
+                </span>
+                <h3>Parceria com grandes seguradoras</h3>
+                <p>As principais seguradoras do país para as melhores condições.</p>
+              </article>
+
+              <article class="dif-card" data-slide="4">
+                <span class="dif-card__ic" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+                </span>
+                <h3>Transparência e confiança</h3>
+                <p>Clareza total nas coberturas, sem letras miúdas ou surpresas.</p>
+              </article>
+
+              <article class="dif-card" data-slide="5">
+                <span class="dif-card__ic" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><path d="M21 16a2 2 0 0 1-2 2h-1a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1h3z"/><path d="M3 16a2 2 0 0 0 2 2h1a1 1 0 0 0 1-1v-3a1 1 0 0 0-1-1H3z"/></svg>
+                </span>
+                <h3>Suporte completo ao cliente</h3>
+                <p>Acompanhamento do primeiro contato à resolução do sinistro.</p>
+              </article>
+
+            </div>
+          </div>
+          <div class="diferenciais-carousel__dots" id="diferenciaisDots" role="tablist" aria-label="Navegação dos diferenciais"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ + SIMULAÇÃO ============ -->
+    <section class="section faq-sim" id="simulacao" aria-labelledby="simulacao-title">
+      <div class="container faq-sim__grid">
+        <div class="faq reveal">
+          <header class="section__header section__header--left">
+            <span class="section__label">Dúvidas frequentes</span>
+            <h2 class="section__title">Perguntas frequentes</h2>
+            <p class="section__desc">Tudo o que você precisa saber antes de contratar.</p>
+          </header>
+          <div class="accordion" id="faqAccordion">
+            <div class="accordion__item">
+              <button class="accordion__trigger" aria-expanded="false" aria-controls="faq1" id="faq1-btn">
+                <span>Como funciona a cotação?</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion__panel" id="faq1" role="region" aria-labelledby="faq1-btn" hidden>
+                <p>Você entra em contato conosco e analisamos o seu perfil e a sua necessidade para encontrar a melhor cobertura com ótimo custo-benefício.</p>
+              </div>
+            </div>
+            <div class="accordion__item">
+              <button class="accordion__trigger" aria-expanded="false" aria-controls="faq2" id="faq2-btn">
+                <span>O seguro cobre perda total?</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion__panel" id="faq2" role="region" aria-labelledby="faq2-btn" hidden>
+                <p>Sim. Dependendo da cobertura contratada, o seguro pode cobrir perda total, roubo, furto e diversos outros danos.</p>
+              </div>
+            </div>
+            <div class="accordion__item">
+              <button class="accordion__trigger" aria-expanded="false" aria-controls="faq3" id="faq3-btn">
+                <span>Posso parcelar o seguro?</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion__panel" id="faq3" role="region" aria-labelledby="faq3-btn" hidden>
+                <p>Sim. A maioria das seguradoras oferece opções de parcelamento facilitado.</p>
+              </div>
+            </div>
+            <div class="accordion__item">
+              <button class="accordion__trigger" aria-expanded="false" aria-controls="faq4" id="faq4-btn">
+                <span>Quanto tempo demora para ativar o seguro?</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion__panel" id="faq4" role="region" aria-labelledby="faq4-btn" hidden>
+                <p>Após a aprovação da seguradora e o envio da documentação, a ativação normalmente ocorre rapidamente.</p>
+              </div>
+            </div>
+            <div class="accordion__item">
+              <button class="accordion__trigger" aria-expanded="false" aria-controls="faq5" id="faq5-btn">
+                <span>O seguro agrícola cobre quais equipamentos?</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion__panel" id="faq5" role="region" aria-labelledby="faq5-btn" hidden>
+                <p>Tratores, pulverizadores, colheitadeiras, plantadeiras e diversos outros equipamentos agrícolas.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="simulacao reveal" id="cotacao" data-delay="100">
+          <div class="simulacao__glow" aria-hidden="true"></div>
+          <header class="section__header section__header--left">
+            <span class="section__label">Simule agora</span>
+            <h2 id="simulacao-title" class="section__title">Faça sua simulação agora mesmo</h2>
+            <p class="section__desc">Receba uma cotação personalizada e encontre o seguro ideal para proteger você, sua família, sua empresa ou sua carga.</p>
+          </header>
+          <form class="form" id="simulacaoForm" novalidate>
+            <div class="form__group">
+              <label for="nome">Nome *</label>
+              <input type="text" id="nome" name="nome" placeholder="Seu nome completo" autocomplete="name" required>
+              <span class="form__error" id="nome-error"></span>
+            </div>
+            <div class="form__row">
+              <div class="form__group">
+                <label for="telefone">Telefone *</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(34) 90000-0000" autocomplete="tel" required>
+                <span class="form__error" id="telefone-error"></span>
+              </div>
+              <div class="form__group">
+                <label for="cidade">Cidade *</label>
+                <input type="text" id="cidade" name="cidade" placeholder="Sua cidade" autocomplete="address-level2" required>
+                <span class="form__error" id="cidade-error"></span>
+              </div>
+            </div>
+            <div class="form__group">
+              <label for="tipo">Tipo de Seguro *</label>
+              <select id="tipo" name="tipo" required>
+                <option value="">Selecione...</option>
+                <option value="veicular">Seguro Veicular</option>
+                <option value="vida">Seguro de Vida</option>
+                <option value="residencial">Seguro Residencial</option>
+                <option value="empresarial">Seguro Empresarial</option>
+                <option value="carga">Seguro Transporte de Carga</option>
+                <option value="agricola">Equipamentos Agrícolas</option>
+                <option value="outro">Outro</option>
+              </select>
+              <span class="form__error" id="tipo-error"></span>
+            </div>
+            <div class="form__group">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" rows="3" placeholder="Conte-nos mais sobre o que você precisa..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--cta btn--lg btn--full" id="submitBtn">
+              <span class="btn__text">Solicitar Cotação</span>
+              <span class="btn__loader" aria-hidden="true"></span>
+            </button>
+            <p class="form__hint">Ao enviar, você será direcionado ao WhatsApp (34) 9953-4548 com a mensagem pronta. Cotação 100% gratuita.</p>
+            <div class="form__success" id="formSuccess" role="status" hidden>
+              <strong>WhatsApp aberto com sucesso!</strong>
+              <p>Revise a mensagem e clique em enviar para concluir sua solicitação de cotação.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PARCEIROS ============ -->
+    <section class="section parceiros" id="parceiros" aria-labelledby="parceiros-title">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label">Nossos parceiros</span>
+          <h2 id="parceiros-title" class="section__title">As principais seguradoras do país</h2>
+          <p class="section__desc">Trabalhamos com grandes seguradoras para encontrar a melhor cobertura para você.</p>
+        </header>
+      </div>
+      <div class="parceiros-marquee reveal" id="parceirosMarquee">
+        <div class="parceiros-marquee__fade parceiros-marquee__fade--left" aria-hidden="true"></div>
+        <div class="parceiros-marquee__fade parceiros-marquee__fade--right" aria-hidden="true"></div>
+        <div class="parceiros-marquee__viewport">
+          <div class="parceiros-marquee__track" id="parceirosTrack">
+            <div class="parceiro-logo"><img src="assets/images/partners/alfa-seguradora.svg" alt="Alfa Seguradora" loading="lazy"></div>
+            <div class="parceiro-logo"><img src="assets/images/partners/allianz.svg" alt="Allianz" loading="lazy"></div>
+            <div class="parceiro-logo"><img src="assets/images/partners/azul-seguros.svg" alt="Azul Seguros" loading="lazy"></div>
+            <div class="parceiro-logo"><img src="assets/images/partners/bradesco.svg" alt="Bradesco Seguros" loading="lazy"></div>
+            <div class="parceiro-logo"><img src="assets/images/partners/ezze.svg" alt="Ezze Seguros" loading="lazy"></div>
+            <div class="parceiro-logo"><img src="assets/images/partners/hdi.svg" alt="HDI Seguros" loading="lazy"></div>
+            <div class="parceiro-logo"><img src="assets/images/partners/mapfre.svg" alt="Mapfre" loading="lazy"></div>
+            <div class="parceiro-logo"><img src="assets/images/partners/metlife.svg" alt="MetLife" loading="lazy"></div>
+            <div class="parceiro-logo"><img src="assets/images/partners/porto-seguro.svg" alt="Porto Seguro" loading="lazy"></div>
+            <div class="parceiro-logo"><img src="assets/images/partners/suhai.svg" alt="Suhai Seguradora" loading="lazy"></div>
+            <div class="parceiro-logo"><img src="assets/images/partners/sulamerica.svg" alt="SulAmérica" loading="lazy"></div>
+            <div class="parceiro-logo"><img src="assets/images/partners/sura.svg" alt="Seguros Sura" loading="lazy"></div>
+            <div class="parceiro-logo"><img src="assets/images/partners/tokio-marine.svg" alt="Tokio Marine Seguradora" loading="lazy"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CHAMADA FINAL ============ -->
+    <section class="section cta-final" aria-labelledby="cta-title">
+      <div class="cta-final__bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="cta-final__inner reveal">
+          <span class="section__label section__label--light">Vamos começar?</span>
+          <h2 id="cta-title" class="cta-final__title">Sua proteção começa aqui.</h2>
+          <p class="cta-final__text">
+            Conte com a experiência da Rodoforte Corretora de Seguros para encontrar as melhores soluções em seguros,
+            com atendimento especializado, confiança e segurança para todas as fases da sua vida e do seu negócio.
+          </p>
+          <div class="cta-final__actions">
+            <a href="#cotacao" class="btn btn--cta btn--lg">
+              Solicitar Cotação
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="https://wa.me/553499534548" data-whatsapp-link class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener noreferrer">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884"/></svg>
+              Falar no WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="contato" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#inicio" class="footer__logo-link">
+            <img src="assets/icons/logo.svg" alt="" class="footer__mark" width="56" height="56" aria-hidden="true">
+            <span class="footer__wordmark">Rodo<span class="footer__wordmark-accent">forte</span></span>
+          </a>
+          <p class="footer__tagline">Corretora de Seguros. Proteção inteligente para o que realmente importa.</p>
+          <p class="footer__slogan">“Segurança, confiança e tranquilidade em cada trajeto.”</p>
+        </div>
+        <div class="footer__col">
+          <h4>Seguros</h4>
+          <ul class="footer__list footer__list--plain">
+            <li><a href="#seguros">Veicular</a></li>
+            <li><a href="#seguros">Transporte de Carga</a></li>
+            <li><a href="#seguros">Vida</a></li>
+            <li><a href="#seguros">Residencial</a></li>
+            <li><a href="#seguros">Empresarial</a></li>
+            <li><a href="#seguros">Equipamentos Agrícolas</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Contato</h4>
+          <ul class="footer__list">
+            <li>
+              <a href="https://wa.me/553499534548" target="_blank" rel="noopener noreferrer">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                WhatsApp
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/rodoforteseguros/" target="_blank" rel="noopener noreferrer">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                Instagram
+              </a>
+            </li>
+            <li>
+              <a href="mailto:contato@rodoforte.com.br">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+                contato@rodoforte.com.br
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Onde estamos</h4>
+          <address class="footer__address">
+            Rodoforte Corretora de Seguros<br>
+            Nova Ponte — MG
+          </address>
+          <p class="footer__legal">Atendimento em todo o Brasil.</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <span id="year"></span> Rodoforte Corretora de Seguros. Todos os direitos reservados.</p>
+        <p class="footer__bottom-credit">Proteção inteligente para o que realmente importa.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flutuante -->
+  <a href="https://wa.me/553499534548" data-whatsapp-link class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- Bibliotecas de animação (progressive enhancement — o site funciona sem elas) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="script.js?v=3" defer></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 64" role="img" aria-label="Allianz">
+  <g fill="#003781">
+    <rect x="0" y="22" width="5" height="26" rx="1.5"/>
+    <rect x="9" y="14" width="5" height="34" rx="1.5"/>
+    <rect x="18" y="6" width="5" height="42" rx="1.5"/>
+  </g>
+  <text x="36" y="44" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.5" fill="#003781">Allianz</text>
+</svg>
